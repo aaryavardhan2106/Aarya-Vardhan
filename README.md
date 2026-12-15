@@ -6,8 +6,6 @@ M.Tech CSE Student | Aspiring Software Developer | AI & ML Enthusiast
 
 💻 Interested in Software Development, Artificial Intelligence, Machine Learning, Data Science and Problem Solving.
 
-🚀 Currently working on building AI-powered applications and intelligent software systems.
-
 ### 🛠️ Technical Interests
 - Python Programming
 - Artificial Intelligence & Machine Learning
@@ -29,6 +27,6 @@ Multimodal-Depression-Detection-Using-Deep-Learning-Models
 
 ### 🤝 Connect With Me
 - LinkedIn: [linkedin.com/in/aarya-vardhan-24a9ab2aa]
-- GitHub: [Your GitHub profile URL]
+- GitHub: [https://github.com/aaryavardhan2106]
 
 ⭐ Always learning, building and exploring new technologies!
